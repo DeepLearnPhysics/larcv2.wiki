@@ -1,6 +1,6 @@
 
 
-# What to learn: using larcv
+## Using larcv
 
-# What to learn: developing larcv
+## Developing larcv
 
