@@ -1,6 +1,7 @@
 
 
-## Using larcv
+## Use larcv
 
-## Developing larcv
+
+## Develop larcv
 
