@@ -6,6 +6,8 @@ It's a software that provides...
 * data processing framework to read/write/analyze/modify a large chunk of data with algorithms
 * extensive Python interfaces that allow bindings to Python code (your jupyter notebook, [caffe](http://caffe.berkeleyvision.org), [TensorFlow](https://www.tensorflow.org), [PyTorch](http://pytorch.org))
 
+See [Introduction](https://github.com/DeepLearnPhysics/larcv2/wiki/Introduction) to learn more about LArCV.
+
 # Why LArCV?
 
 LArCV is developed to bridge a physics experiment software and deep neural network (DNN) softwares. The latter is developed by an industry or open-source software community. One major challenge for experimental physicists (us!) to use DNN software is to interface the data representation of their experiment data set. In most cases both data and file format follow different paradigm between two softwares. LArCV is aimed to fill this gap with three key features:
