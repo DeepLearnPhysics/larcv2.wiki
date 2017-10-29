@@ -12,6 +12,7 @@ LArCV is developed to bridge a physics experiment software and deep neural netwo
 1. Physics data representation suited for volumetric/image processing
 2. File I/O
 3. Volumetric/Image processing algorithms
+
 With 1 physics data is represented in the format natural to DNN softwares which ultimately work on simple matrix (tensor) format. With 2 one can also "save" converted data representation in a file, which is typically smaller than the original data file with full physics information. This makes a large chunk of data more portable with a smaller file size. Finally 3 provides algorithms to pre-process image/volumetric data before/after interfacing with DNN software. This does not require data to be saved in LArCV specific file format: one can convert experiment data into 1 first, then apply 3 on the fly without saving any output file.
 
 We started this for [MicroBooNE experiment](https://www-microboone.fnal.gov) originally, which employees liquid argon time projection chamber (LArTPC) detector. We
