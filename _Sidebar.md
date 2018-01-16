@@ -1,6 +1,7 @@
 # [LArCV Wiki](https://github.com/DeepLearnPhysics/larcv2/wiki)
 * <strong>[Introduction](https://github.com/DeepLearnPhysics/larcv2/wiki/Introduction)</strong>
 * <strong>[Installation](https://github.com/DeepLearnPhysics/larcv2/wiki/Installation)</strong>
+* <strong>[Data Files](https://github.com/DeepLearnPhysics/larcv2/wiki/LArCV-Data-Files)</strong>
 * <strong>[Data Product](https://github.com/DeepLearnPhysics/larcv2/wiki/Data-Product)</strong>
     * <strong>[File IO](https://github.com/DeepLearnPhysics/larcv2/wiki/IOManager)</strong>
     * <strong>[Converting Data Product/Representation](https://github.com/DeepLearnPhysics/larcv2/wiki/Conversion)</strong>
