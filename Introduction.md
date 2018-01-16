@@ -8,21 +8,21 @@ It's a software that provides...
 
 # Is LArCV for me?
 
-Here are example cases LArCV **might be useful for you**.
+Here are example cases larcv **might be useful for you**.
 * Looking for machine learning (ML) projects using open data set.
 * Interested in image/volumetric data processing software toolkit.
 * Want to apply ML for data analysis but there is no related effort in collaboration.
 * Need tools to bridge between non-ML software/data and open-source ML softwares.
 * To keep data file size reasonable, I need a better format than mine = plain image format (like png) or zipped csv text file.
 
-Here are example cases LArCV is **probably not for you**.
+Here are example cases larcv is **probably not for you**.
 * You (or your collaboration) already have necessary software tools to apply ML.
-* I am happy with the way I have been working without LArCV.
+* I am happy with the way I have been working without larcv.
 
 This is getting boring, but here are example cases **we would love you to join**
-* You used LArCV and have constructive criticism to it (please share!)
+* You used larcv and have constructive criticism to it (please share!)
 
-# Getting started
+# Learning LArCV
 In case this could be a helpful guide for you here we introduce two ways to get started with larcv many of users ended up following. 
 
 ## Bottoms-up 
