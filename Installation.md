@@ -1,4 +1,3 @@
-# Installation
 You can use larcv in 2 ways: either a source build or getting docker/singularity image. We cover both methods in this page.
 
 # Building from source
