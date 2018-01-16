@@ -22,23 +22,28 @@ Here are example cases LArCV is **probably not for you**.
 This is getting boring, but here are example cases **we would love you to join**
 * You used LArCV and have constructive criticism to it (please share!)
 
-# Apart from LArCV: our group
-Even if you decided LArCV is not for you, if you are enthusiastic about applying ML techniques to physical science research work, you would be most welcome to join [our group](http://deeplearnphysics.org). We consist of physicists across different experiments, working together to develop ML techniques for data reconstruction and analysis. LArCV is one of many we carry as a collaborative effort. We would be excited to hear about your ideas and research. We are keen to provide necessary help if you want to get started. Feel free to [contact us](mailto:contact@deeplearnphysics.org).
+# Getting started
+In case this could be a helpful guide for you here we introduce two ways to get started with larcv many of users ended up following. 
 
+## Bottoms-up 
+If you want to have a concrete understanding of the software basics, start by following the sections in this wiki pages where we attempt to describe how larcv works in depth. [Contact us](mailto:contact@deeplearnphysics.org) to join our larcv slack channel. If you need some milestones for this long reading, here's some: **FileIO, data products, running batch event loop, larcv visualization tool, `larcv_threadio`**.
 
-# Typical workflow using LArCV
+## Top-down
+If you prefer **top-down learning**, follow [the quick start](http://deeplearnphysics.org/Blog/tutorial_summary.html#tutorial_summary) in our blog post. This tutorial is a minimal guidance to go over important larcv functionalities and get you ready to train some machine learning algorithms using [public data](https://deeplearnphysics.org/DataChallenge). If you find something you want to learn more in depth, you can come back to a corresponding wiki page. Note, however, that the tutorials do not cover **how to run batch event loop** which is described in this wiki.
 
+# Typical workflows
+If this is helpful, here are 2 typical workflows most larcv users ended up following.
 
+## Case 1: stand-alone project
+First, you want to learn larcv to the minimum level you can [train an example machine learning algorithms](http://deeplearnphysics.org/Blog/tutorials/tutorial-05.html). Second, apply to your project! If you are looking for a project, [contact us](mailto:contact@deeplearnphysics.org)! If you have a specific machine learning task in your mind, feel free to use our [open data](mailto:contact@deeplearnphysics.org]! If you don't find type of data you need in our list, you can [send a request](mailto:contact@deeplearnphysics.org).
 
-LArCV is developed to bridge a physics experiment software and deep neural network (DNN) softwares. The latter is developed by an industry or open-source software community. One major challenge for experimental physicists (us!) to use DNN software is to interface the data representation of their experiment data set. In most cases both data and file format follow different paradigm between two softwares. LArCV is aimed to fill this gap with four key features:
-1. Volumetric/image data representation
-2. Volumetric/Image processing algorithms development
-3. Interface to other open-source softwares (Python/C++)
-4. File I/O
+## Case 2: application to experiment's data analysis
+A few of us have gone through this path to adopt experiment's software. Here are the steps.
 
-With 1 physics data is represented in the format natural to DNN softwares which ultimately work on simple matrix (tensor) format. You can develop your own algorithm (2) to process such data. With 3 you can use external softwares such as OpenCV and numpy for data massaging, and interface with popular DNN softwares such as tensorflow, pytorch, and caffe. Last but not the least, with you can save your data at any state using 4.
+0. Convince yourself that you want to do this (=larcv is for you). We recommend you go over [tutorials](http://deeplearnphysics.org/Blog/tutorial_summary.html#tutorial_summary) at minimum. Know you can always consult with us.
+1. Decide what kind of machine learning task you want to attack (maybe this comes before step 0).
+2. Plan what kind of information you would like to store to train an algorithm for what you decide for step 1.
+3. Design how you write your code to extract necessary information from your experimental software/data into your larcv file (consult with us if needed).
+4. Loop over "write code" => "compile" => "run" => "orz" until it works the way you wish.
+5. Write your machine learning algorithm and code to train with your larcv file.
 
-## Use larcv
-
-
-## Develop larcv
