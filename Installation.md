@@ -25,5 +25,8 @@ That's it. When you want to use the built larcv from a different process, you on
 
 You can read [demo jupyter notebook](http://deeplearnphysics.org/Blog/tutorials/tutorial-01.html) for these steps in our blog.
 
+### How to clean up
+It's as simple as `rm -r build` at larcv repository top directory.
+
 # Docker images
 You can find larcv2 [tagged images](https://hub.docker.com/r/deeplearnphysics/larcv2/tags/) on our [group's docker hub](https://hub.docker.com/u/deeplearnphysics/dashboard/). To learn how to run a docker image on your machine, read [docker documentation](https://docs.docker.com/get-started/). You won't need to learn all steps there **to just use our image in a single process**. Again feel free to [contact us](mailto:contact@deeplearnphysics.org).
