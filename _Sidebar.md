@@ -3,7 +3,7 @@
 * <strong>[Installation](https://github.com/DeepLearnPhysics/larcv2/wiki/Installation)</strong>
 * <strong>[Accessing Data Files](https://github.com/DeepLearnPhysics/larcv2/wiki/LArCV-Data-Files)</strong>
 * <strong>[List of Data Products](https://github.com/DeepLearnPhysics/larcv2/wiki/Data-Product)</strong>
-    * <strong>[Converting Data Product/Representation](https://github.com/DeepLearnPhysics/larcv2/wiki/Conversion)</strong>
+    * <strong>[as_ndarray: data conversion](https://github.com/DeepLearnPhysics/larcv2/wiki/Conversion)</strong>
 * <strong>[Processing Data](https://github.com/DeepLearnPhysics/larcv2/wiki/Processing-Data)</strong>
     * <strong>[Modulated Data Processing](https://github.com/DeepLearnPhysics/larcv2/wiki/Modular-Data-Process)</strong>
 * <strong>[Visualization](https://github.com/DeepLearnPhysics/larcv2/wiki/Visualization)</strong>
