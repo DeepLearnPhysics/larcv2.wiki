@@ -1,4 +1,4 @@
-# [LArCV Wiki](https://github.com/DeepLearnPhysics/larcv2/wiki)
+# [LArCV Wiki Top](https://github.com/DeepLearnPhysics/larcv2/wiki)
 * <strong>[Introduction](https://github.com/DeepLearnPhysics/larcv2/wiki/Introduction)</strong>
 * <strong>[Installation](https://github.com/DeepLearnPhysics/larcv2/wiki/Installation)</strong>
 * <strong>[Accessing Data Files](https://github.com/DeepLearnPhysics/larcv2/wiki/LArCV-Data-Files)</strong>
