@@ -6,7 +6,7 @@ It's a software that provides...
 * data processing framework to read/write/analyze/modify a large chunk of data with algorithms
 * extensive Python interfaces that allow bindings to Python code (your jupyter notebook, [caffe](http://caffe.berkeleyvision.org), [TensorFlow](https://www.tensorflow.org), [PyTorch](http://pytorch.org))
 
-See **[Introduction](https://github.com/DeepLearnPhysics/larcv2/wiki/Introduction)** to learn more about LArCV.
+See **[Introduction](https://github.com/DeepLearnPhysics/larcv2/wiki/Introduction)** and follow wiki pages to learn more about LArCV. 
 
 # Apart from LArCV: our group
 If you are enthusiastic about applying ML techniques to physical science research work, you would be most welcome to join [our group](http://deeplearnphysics.org). We are a group of experimental particle physicists from several physics experiments, working together to develop ML techniques for data reconstruction and analysis. LArCV is one of many we carry as a collaborative effort. We would be excited to hear about your ideas and research. We are keen to provide necessary help if you want to get started. Feel free to [contact us](mailto:contact@deeplearnphysics.org).
