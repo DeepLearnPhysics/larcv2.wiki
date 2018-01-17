@@ -5,6 +5,5 @@
 * <strong>[List of Data Products](https://github.com/DeepLearnPhysics/larcv2/wiki/Data-Product)</strong>
     * <strong>[as_ndarray: data conversion](https://github.com/DeepLearnPhysics/larcv2/wiki/Conversion)</strong>
 * <strong>[Processing Data](https://github.com/DeepLearnPhysics/larcv2/wiki/Processing-Data)</strong>
-    * <strong>[Modulated Data Processing](https://github.com/DeepLearnPhysics/larcv2/wiki/Modular-Data-Process)</strong>
 * <strong>[Visualization](https://github.com/DeepLearnPhysics/larcv2/wiki/Visualization)</strong>
 * <strong>[Fast-Read API for Training](https://github.com/DeepLearnPhysics/larcv2/wiki/ThreadProcessor)</strong>
